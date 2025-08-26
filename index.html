@@ -10,8 +10,6 @@
       color: red;
     }
   </style>
-
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -19,54 +17,29 @@
 
   <h2>Create element</h2>
   <div id="create"></div>
-  <script>
-    $('#create').append("<p>This element was created using jQuery.</p>");
-  </script>
 
   <h2>Update element</h2>
   <div id="update">This is the default text.</div>
-  <script>
-    $('#update').text("This text was updated using jQuery.");
-  </script>
 
   <h2>Remove element</h2>
   <div>The second div was removed using jQuery.</div>
   <div id="remove">This is the default text.</div>
-  <script>
-    $('#remove').remove();
-  </script>
 
   <h2>Events</h2>
   <div>The event handler was created using jQuery.</div>
   <button>Click Me</button>
-  <script>
-    $('button').on('click', function() {
-      alert('This event handler was added using jQuery.');
-    });
-  </script>
 
   <h2>Add class</h2>
   <div id="add-class">This class was added using jQuery.</div>
 
-  <script>
-    $('#add-class').addClass('red');
-  </script>
-
   <h2>Remove class</h2>
   <div id="remove-class" class="red">This class was removed using jQuery.</div>
-
-  <script>
-    $('#remove-class').removeClass('red');
-  </script>
 
   <h2>AJAX</h2>
   <div>The data below was fetched using one of jQuery's AJAX methods.</div>
   <div id="ajax"></div>
 
-  <script>
-    $.getJSON('data.json', function(data) {
-      $("#ajax").text("Name: " + data.name + ", Age: " + data.age);
-    });
-  </script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="main.js"></script>
 </body>
 </html>
